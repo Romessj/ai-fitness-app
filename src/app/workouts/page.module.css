@@ -1,0 +1,200 @@
+.container {
+  min-height: 100vh;
+  background-color: var(--background);
+  padding: 2rem 1rem 6rem 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+.finishedContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: var(--background);
+}
+
+.celebration {
+  text-align: center;
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.celebration svg {
+  margin-bottom: 1rem;
+}
+
+.redirectText {
+  color: #888;
+  margin-top: 1rem;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.headerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.backButton {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--surface);
+  transition: background-color 0.2s;
+}
+
+.progressText {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--accent-neon);
+  background-color: rgba(215, 255, 0, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+}
+
+.routineMeta {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.metaBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background-color: var(--surface);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.exerciseList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.exerciseCard {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.exerciseCard:hover {
+  border-color: var(--surface-hover);
+}
+
+.exerciseCard.done {
+  background-color: rgba(215, 255, 0, 0.05);
+  border-color: var(--accent-neon);
+  opacity: 0.8;
+}
+
+.exHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.exTitleGroup {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.exNumber {
+  width: 32px;
+  height: 32px;
+  background-color: var(--background);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #888;
+}
+
+.exerciseCard.done .exNumber {
+  background-color: var(--accent-neon);
+  color: #000;
+}
+
+.checkBtn {
+  background: transparent;
+  border: none;
+  color: var(--border);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.checkBtnDone {
+  color: var(--accent-neon);
+}
+
+.exDetails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.exTarget, .exMetrics, .exRest {
+  font-size: 0.875rem;
+  background-color: var(--background);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.exInstructions {
+  font-size: 0.95rem;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.exErrors {
+  margin-top: 0.5rem;
+  color: var(--accent-red);
+}
+
+.finishBtn {
+  width: 100%;
+  margin-top: 2rem;
+  padding: 1.2rem;
+  font-size: 1.1rem;
+}
+
+.finishBtn:disabled {
+  opacity: 0.5;
+  background-color: var(--surface);
+  color: #888;
+  cursor: not-allowed;
+  transform: none;
+}
